@@ -1,0 +1,1 @@
+This was the final project of the course and was about how i use all the technologies that we learned .

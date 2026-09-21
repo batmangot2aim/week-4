@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniAmazon - E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">AMAZONjr</div>
+            <div class="nav-links">
+                <button id="homeBtn" class="nav-btn active">Home</button>
+                <button id="cartBtn" class="nav-btn">
+                    🛒 Cart <span id="cartCount" class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="homePage" class="page">
+        <div class="container">
+            <h1>Welcome to AMAZONjr</h1>
+            <p class="subtitle">Discover amazing products at great prices</p>
+
+            <!-- Search Bar (optional) -->
+            <div class="search-section">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search products..." 
+                    class="search-bar"
+                >
+            </div>
+
+            <!-- Products Grid -->
+            <div id="productsGrid" class="products-grid">
+                <!-- Products will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CART PAGE -->
+    <div id="cartPage" class="page hidden">
+        <div class="container">
+            <h1>Shopping Cart</h1>
+            
+            <div id="emptyCart" class="empty-cart">
+                <p>Your cart is empty</p>
+                <button class="btn-primary" onclick="goHome()">Continue Shopping</button>
+            </div>
+
+            <div id="cartContent" class="cart-content hidden">
+                <div id="cartItems" class="cart-items">
+                    <!-- Cart items will be inserted here -->
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (10%):</span>
+                        <span id="tax">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="total">$0.00</span>
+                    </div>
+                    <button class="btn-primary" style="width: 100%; margin-top: 1rem;">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="Product" class="modal-image">
+                
+                <div class="modal-details">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                    
+                    <div class="modal-price">
+                        <span class="price" id="modalPrice"></span>
+                        <span class="rating">⭐ 4.5/5</span>
+                    </div>
+
+                    <div class="modal-quantity">
+                        <label>Quantity:</label>
+                        <input type="number" id="quantityInput" min="1" max="10" value="1">
+                    </div>
+
+                    <button class="btn-primary" onclick="addToCart()">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="Amscript.js"></script>
+</body>
+</html>
