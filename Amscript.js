@@ -20,7 +20,7 @@ const products = [
         id: 3,
         title: "Ultra-Fast USB-C Charging Cable",
         price: 16.99,
-        image: "https://images.unsplash.com/photo-1609034227505-5876f6aa4e90?w=400&h=400&fit=crop",
+        image:"image/usbc.jpg",
         description: "High-speed charging and data transfer cable with braided nylon durability. Supports up to 240W fast charging and 10Gbps data transfer. 6-foot length with guaranteed 5-year warranty."
     },
     {
@@ -48,14 +48,14 @@ const products = [
         id: 7,
         title: "Premium Aluminum Laptop Stand",
         price: 54.99,
-        image: "https://images.unsplash.com/photo-1587829191301-4ee94d872cfe?w=400&h=400&fit=crop",
+        image: "images/stand.jpg",
         description: "Ergonomic aluminum stand with 7-level height adjustment. Compatible with all laptops from 10\" to 17\". Promotes better posture and reduces neck strain. Non-slip pads protect your devices."
     },
     {
         id: 8,
         title: "Professional 1080p HD Webcam",
         price: 119.99,
-        image: "https://images.unsplash.com/photo-1598080150512-47a4e6eb0b1a?w=400&h=400&fit=crop",
+        image: "images/webcam.jpg",
         description: "Full 1080p HD recording at 30fps with wide 90-degree field of view. Built-in dual microphones with noise cancellation. Perfect for streaming, video calls, and content creation. USB plug-and-play."
     }
 ];
