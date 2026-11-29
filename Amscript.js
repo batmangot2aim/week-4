@@ -20,7 +20,7 @@ const products = [
         id: 3,
         title: "Ultra-Fast USB-C Charging Cable",
         price: 16.99,
-        image:"image/usbc.jpg",
+        image:"images/usbc.jpg",
         description: "High-speed charging and data transfer cable with braided nylon durability. Supports up to 240W fast charging and 10Gbps data transfer. 6-foot length with guaranteed 5-year warranty."
     },
     {
